@@ -184,6 +184,7 @@ NOTE: We only include papers with experiments on real physical robotics, in high
 
 ### Foundation models and robotics
 - **Awesome-LLM-Robotics** [repo link](https://github.com/GT-RIPL/Awesome-LLM-Robotics)
+- **Awesome Embodied AI** [repo link](https://github.com/fendouai/awesome-embodied-ai)
 - **Foundation Models in Robotics: Applications, Challenges, and the Future**, 2023, [paper link](https://arxiv.org/pdf/2312.07843.pdf)
 - **Neural Scaling Laws for Embodied AI**, 22 May 2024 , [paper link](https://arxiv.org/abs/2405.14005)
 
