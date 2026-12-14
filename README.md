@@ -167,6 +167,7 @@ NOTE: We only include papers with experiments on real physical robotics, in high
 - RIGVid **Robotic Manipulation by Imitating Generated Videos Without Physical Demonstrations**, 1 Jul 2025, [paper link](https://arxiv.org/pdf/2507.00990)
 - NovaFlow **NovaFlow: Zero-Shot Manipulation via Actionable Flow from Generated Videos**, 9 Oct 2025, [paper link](https://arxiv.org/pdf/2510.08568)
 - PhysWorld **Robot Learning from a Physical World Model**, 10 Nov 2025, [paper link](https://arxiv.org/pdf/2511.07416)
+- ContactFlow **ContactFlow: A video action conditioning that transfers across embodiments**, 29 Jul 2026, [paper link](https://arxiv.org/pdf/2607.26579)
   
 
 ## Related Surveys and repositories
